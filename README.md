@@ -28,8 +28,8 @@ Three dishes were considered before this one was picked:
 
 ## How it works
 
-`main.py` paints the finished plate procedurally with Pillow (standard
-library + Pillow only, no network, no assets) and writes a 1024x1024 PNG to
+`main.py` paints the finished plate procedurally with pure Python standard
+library only (no third-party packages, no network, no assets) and writes a 1024x1024 PNG to
 `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`):
 
 ```sh
